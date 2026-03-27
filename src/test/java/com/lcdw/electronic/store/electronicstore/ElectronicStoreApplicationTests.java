@@ -1,0 +1,14 @@
+package com.lcdw.electronic.store.electronicstore;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class ElectronicStoreApplicationTests {
+
+    @Test
+    void contextLoads() {
+        System.out.println("Testing our project");
+    }
+
+}

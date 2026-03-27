@@ -1,0 +1,18 @@
+package com.lcdw.electronic.store.electronicstore.validate;
+
+import jakarta.validation.Constraint;
+import jakarta.validation.ConstraintValidator;
+import jakarta.validation.ConstraintValidatorContext;
+import jdk.jfr.Category;
+
+public class ImageNameValidator implements ConstraintValidator<ImageNameValid,String> {
+
+
+    @Override
+    public boolean isValid(String s, ConstraintValidatorContext constraintValidatorContext) {
+        if(s.isBlank())
+            return false;
+        else
+            return true;
+    }
+}
